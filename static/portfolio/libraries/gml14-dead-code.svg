@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">GML 1.4 Dead Code — green G gear with a 1.4 badge over crossed bones</title>
+  <defs>
+    <linearGradient id="ink" x2=".28" y2="1">
+      <stop stop-color="#343559"/><stop offset="1" stop-color="#131428"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".25" y2="1">
+      <stop stop-color="#edf6ff"/><stop offset=".46" stop-color="#abbad1"/>
+      <stop offset=".48" stop-color="#8190af"/><stop offset="1" stop-color="#506080"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2=".2" y2="1">
+      <stop stop-color="#dcff7b"/><stop offset=".45" stop-color="#9bf438"/>
+      <stop offset="1" stop-color="#39d979"/>
+    </linearGradient>
+    <g id="bone">
+      <path fill="#fff5da" d="M92 76 63 48C72 21 37 15 36 37 13 40 22 73 48 63L77 92Z"/>
+      <path fill="#c7b9b2" d="M26 50Q31 64 50 55L79 82 77 92 48 63Q29 68 26 50ZM62 35Q62 44 55 48L85 78 92 76 63 48Q66 39 62 35Z"/>
+      <path fill="none" stroke="#101126" stroke-width="6" stroke-linejoin="round" d="M92 76 63 48C72 21 37 15 36 37 13 40 22 73 48 63L77 92"/>
+      <path fill="none" stroke="white" stroke-width="5" stroke-linecap="round" d="M45 37Q48 30 55 35M32 49 34 46"/>
+    </g>
+    <path id="gear" d="M112 44H144L148 57 164 64 177 57 199 79 192 92 199 108 212 112V144L199 148 192 164 199 177 177 199 164 192 148 199 144 212H112L108 199 92 192 79 199 57 177 64 164 57 148 44 144V112L57 108 64 92 57 79 79 57 92 64 108 57Z"/>
+    <path id="letter" d="M166 94 151 109 141 99H117L99 117V139L117 157H141L154 144V137H126V118H175V152L149 178H108L78 148V108L108 78H150Z"/>
+    <path id="glint" fill="#ffffda" d="M0-12 3-3 10 0 3 3 0 12-3 3-10 0-3-3Z"/>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#ink)"/>
+  <g transform="translate(0 -3)">
+    <use xlink:href="#bone"/><use xlink:href="#bone" transform="rotate(90 128 128)"/>
+    <use xlink:href="#bone" transform="rotate(180 128 128)"/><use xlink:href="#bone" transform="rotate(270 128 128)"/>
+    <g transform="translate(10 10) scale(.922)">
+      <g stroke="#101126" stroke-width="7" stroke-linejoin="round">
+        <use xlink:href="#gear" y="8" fill="#374361"/>
+        <use xlink:href="#gear" fill="url(#steel)"/>
+      </g>
+      <path fill="none" stroke="#fff" stroke-width="3" d="M63 80 80 63 92 69M112 58 115 49H141M49 138V116L58 113"/>
+      <circle cx="128" cy="128" r="63" fill="#17192d" stroke="#414961" stroke-width="4"/>
+      <path d="M69 147A62 62 0 0 0 187 147" fill="none" stroke="#b5c4db" stroke-width="3"/>
+      <use xlink:href="#letter" y="6" fill="#147557"/>
+      <use xlink:href="#letter" fill="url(#enamel)"/>
+      <path fill="#f3ffb2" d="M78 108 108 78H150L154 82H110L78 114ZM126 118H175V122H126Z"/>
+      <path fill="#fff" opacity=".15" d="M78 108 108 78H150L128 99H117L99 117V128L78 149Z"/>
+    </g>
+  </g>
+  <use xlink:href="#glint" x="83" y="33"/><use xlink:href="#glint" transform="translate(219 168) scale(.8)"/>
+  <g transform="translate(128 207) scale(1.16)">
+    <rect x="-47" y="-25" width="94" height="54" rx="14" fill="#101126"/>
+    <rect x="-41" y="-19" width="82" height="42" rx="9" fill="#13765c"/>
+    <rect x="-41" y="-19" width="82" height="38" rx="9" fill="#a5fa50"/>
+    <path d="M-36-14Q-34-17-30-17H30Q34-17 36-14Z" fill="#ecffab"/>
+    <path fill="#101126" fill-rule="evenodd" d="M-31-6-22-12H-15V6H-10V12H-31V6H-23V-4L-31 1ZM-6 5H1V12H-6ZM17-12H28V2H32V8H28V12H20V8H5V2ZM20-5 14 2H20Z"/>
+  </g>
+</svg>

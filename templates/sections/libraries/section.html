@@ -1,0 +1,22 @@
+{% extends "sections/section_seo.html" %}
+
+{% block additionalResources %}
+{{ super() }}
+<link rel="stylesheet" href="{{ get_url(path='css/sections/portfolio/libraries.css') }}">
+{% endblock %}
+
+{% block content %}
+<main class="libraries">
+    <h1>{{ section.title }}</h1>
+    <p>{{ section.description }}</p>
+    {% for library in section.pages %}
+    <a class="library-card" href="{{ library.permalink }}">
+        <img src="{{ get_url(path=library.extra.logo) }}" alt="" width="96" height="96">
+        <div>
+            <h2>{{ library.title }}</h2>
+            <p>{{ library.description }}</p>
+        </div>
+    </a>
+    {% endfor %}
+</main>
+{% endblock %}

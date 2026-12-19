@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block additionalResources %}
+<title>{{ page.title }} | Dynamotivation</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.permalink | safe }}">
+<link rel="stylesheet" href="{{ get_url(path='css/sections/portfolio/libraries.css') }}">
+{% endblock %}
+
+{% block content %}
+<main class="libraries">
+    <a href="{{ get_url(path='@/portfolio/libraries/_index.md') }}">← Libraries</a>
+    <div class="library-heading">
+        <img src="{{ get_url(path=page.extra.logo) }}" alt="" width="112" height="112">
+        <h1>{{ page.title }}</h1>
+    </div>
+    <p>{{ page.description }}</p>
+    {{ page.content | safe }}
+</main>
+{% endblock %}
