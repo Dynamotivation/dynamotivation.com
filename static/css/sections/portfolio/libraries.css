@@ -1,0 +1,78 @@
+.libraries {
+    --library-gap: clamp(1rem, 3vw, 2rem);
+    --library-radius: 1.25rem;
+    --library-panel: color-mix(in srgb, var(--text-color) 6%, var(--background-color));
+    --library-icon: clamp(4rem, 16vw, 7rem);
+    max-width: min(48rem, 90vw);
+    margin: max(7rem, 15vh) auto 20vh;
+    font-size: 1.1rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.libraries h1,
+.libraries h2 {
+    line-height: 1.12;
+    margin: 0;
+}
+
+.libraries h1 {
+    font-size: clamp(2rem, 6vw, 4rem);
+}
+
+.libraries > h2 {
+    margin-top: 2em;
+}
+
+.library-heading,
+.library-card {
+    display: flex;
+    align-items: center;
+    gap: var(--library-gap);
+    margin-top: var(--library-gap);
+}
+
+.library-heading img,
+.library-card img {
+    width: var(--library-icon);
+    height: auto;
+    border-radius: 22%;
+}
+
+.libraries .library-card {
+    padding: var(--library-gap);
+    border-radius: var(--library-radius);
+    background: var(--library-panel);
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.library-card p {
+    margin: .5em 0 0;
+}
+
+.library-card:is(:hover, :focus-visible) h2 {
+    text-decoration: underline;
+    text-decoration-color: var(--main-color);
+    text-underline-offset: .15em;
+}
+
+.libraries pre {
+    overflow-x: auto;
+    padding: 1rem;
+    border-radius: calc(var(--library-radius) / 2);
+    background: var(--library-panel);
+}
+
+.libraries code,
+.libraries code * {
+    font-family: ui-monospace, monospace;
+    font-size: .95em;
+}
+
+@media (max-width: 32rem) {
+    .library-card {
+        align-items: start;
+        flex-direction: column;
+    }
+}
